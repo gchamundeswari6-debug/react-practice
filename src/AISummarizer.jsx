@@ -28,7 +28,13 @@ function AISummarizer() {
                 throw new Error('Failed to fetch users')
             }
 
-            const data = await response.json()
+            let data
+
+            try {
+                data = await response.json()
+            } catch {
+                throw new Error('Invalid server response. Please try again.')
+            }
             setUsers(data)
 
         } catch (error) {
@@ -53,6 +59,10 @@ function AISummarizer() {
             setError('Please enter at least 20 characters.')
             return
         }
+        if (!API_URL) {
+            setError('API URL is not configured. Please try again later.')
+            return
+        }
         setLoading(true)
         setSummary('')
         setError('')
@@ -60,7 +70,7 @@ function AISummarizer() {
 
         try {
             const response = await fetch(
-                `${import.meta.env.VITE_API_URL}/summarize`,
+                `${API_URL}/summarize`,
                 {
                     method: 'POST',
                     headers: {
@@ -72,12 +82,17 @@ function AISummarizer() {
                 }
             )
 
-            const data = await response.json()
+            let data
+
+            try {
+                data = await response.json()
+            } catch {
+                throw new Error('Invalid server response. Please try again.')
+            }
 
             if (!response.ok) {
                 throw new Error(data.error || 'Failed to summarize')
             }
-            console.log('data', data)
 
             setSummary(data.summary)
             setSuccess('Summary generated successfully!')
