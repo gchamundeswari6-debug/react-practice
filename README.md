@@ -1,25 +1,101 @@
-# React + Vite
+# AI Text Summarizer – React + AI
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A full-stack AI-powered text summarization application built using React, Node.js, Express, and Google Gemini AI.
 
-Currently, two official plugins are available:
+## Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+[Open AI Text Summarizer](https://react-ai-summarizer-omega.vercel.app)
 
-## React Compiler
+## GitHub Repository
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+[View Source Code](https://github.com/gchamundeswari6-debug/react-practice)
 
-## Expanding the ESLint configuration
+## Project Overview
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+This application allows users to enter text and generate concise summaries using Google Gemini AI.
 
-## Day 30 – Testing Results
+The project demonstrates React frontend development, REST API integration, backend development, AI integration, error handling, and cloud deployment.
 
-Completed end-to-end testing of the deployed AI Text Summarizer.
+## Features
 
-### Test Cases
+- AI-powered text summarization
+- Google Gemini API integration
+- Minimum 20-character input validation
+- Empty input validation
+- Loading state while generating summaries
+- Error and success messages
+- Clear button to reset the input and summary
+- User data fetching using REST API
+- Frontend and backend integration
+- Responsive user interface
+
+## Technologies Used
+
+### Frontend
+- React.js 19
+- JavaScript (ES6+)
+- Vite
+- Bootstrap 5
+- CSS3
+- Fetch API
+
+### Backend
+- Node.js
+- Express.js 5
+- Google GenAI SDK
+- Google Gemini AI
+- REST API
+
+### Tools & Deployment
+- Git and GitHub
+- VS Code
+- Vercel – Frontend Deployment
+- Render – Backend Deployment
+- Postman
+
+## Project Structure
+
+```text
+react-practice/
+├── src/
+│   ├── AISummarizer.jsx
+│   ├── App.jsx
+│   └── App.css
+├── server/
+│   └── index.js
+├── public/
+├── package.json
+└── README.md
+```
+
+## API Integration
+
+- Google Gemini API is used to generate text summaries.
+- JSONPlaceholder API is used to fetch sample user data.
+- The React frontend communicates with the Express backend through REST API requests.
+
+## Environment Variables
+
+The application uses environment variables for configuration.
+
+Frontend:
+- `VITE_API_URL`
+
+Backend:
+- `GEMINI_API_KEY`
+- `FRONTEND_URL`
+
+API keys and secret values should be stored securely in environment variables and should never be committed to GitHub.
+
+## Deployment
+
+- Frontend: Vercel
+- Backend: Render
+- AI Service: Google Gemini
+
+## Testing Results
+
+### Day 30 – Application Testing
 
 - [x] AI Summary Generation
 - [x] Empty Input Validation
@@ -28,10 +104,27 @@ Completed end-to-end testing of the deployed AI Text Summarizer.
 - [x] Loading State
 - [x] Frontend and Backend Integration
 
-All test cases passed successfully.
+### Day 31 – Error Handling Improvements
 
-### Deployment
+- [x] API URL configuration validation
+- [x] Invalid server response handling
+- [x] Improved error handling
+- [x] Production build verification
 
-- Frontend: Vercel
-- Backend: Render
-- AI Integration: Google Gemini
+### Day 32 – Final Verification
+
+- [x] Production deployment verification
+- [x] Live AI summary generation
+- [x] Clear button verification
+- [x] Final application testing
+
+All tested features are working successfully.
+
+## Author
+
+**Chamundeswari G.**
+
+Frontend Developer | React.js Developer
+
+GitHub: [gchamundeswari6-debug](https://github.com/gchamundeswari6-debug)
+
